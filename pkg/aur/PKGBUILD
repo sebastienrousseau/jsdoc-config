@@ -1,6 +1,6 @@
 # Maintainer: Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 pkgname=nodejs-sebastienrousseau-jsdoc-config
-pkgver=0.0.9
+pkgver=0.0.10
 pkgrel=1
 pkgdesc="Shareable JSDoc documentation generator configuration files and rules"
 arch=('any')
