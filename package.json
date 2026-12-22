@@ -53,7 +53,7 @@
     "jsdoc": ">=4.0.0"
   },
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.10",
+    "@sebastienrousseau/config-kit": "^0.0.12",
     "jsdoc": "^4.0.0"
   },
   "engines": {
